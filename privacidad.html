@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0d10" />
+    <meta name="description" content="Aviso de privacidad de MRT School — Motor Racing Team." />
+    <title>Aviso de privacidad | MRT School</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <style>
+      .privacy-page { min-height: 100vh; display: flex; flex-direction: column; }
+      .privacy-content { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 90px 0; flex: 1; }
+      .privacy-content h1 { margin: 20px 0; font-size: clamp(38px, 7vw, 60px); line-height: 1.1; letter-spacing: -.06em; }
+      .privacy-content h2 { margin: 34px 0 10px; font-size: 18px; }
+      .privacy-content p { color: #b4bdc8; font-size: 13px; line-height: 1.9; }
+      .privacy-content a { color: #ff6a74; text-decoration: underline; text-underline-offset: 3px; }
+      .privacy-content .button { margin-top: 20px; text-decoration: none; }
+    </style>
+  </head>
+  <body class="privacy-page">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="./index.html" aria-label="MRT School, inicio">
+          <img class="brand-logo" src="./assets/mrt-school-logo.png" alt="MRT School — Motor Racing Team" />
+        </a>
+      </div>
+    </header>
+    <main class="privacy-content">
+      <div class="eyebrow"><span class="eyebrow-line"></span> Información importante</div>
+      <h1>Aviso de <span>privacidad.</span></h1>
+      <p>Última actualización: diciembre de 2026.</p>
+      <h2>Responsable y contacto</h2>
+      <p>MRT School — Motor Racing Team, con domicilio en Smz. 22, Mz. 19, Calle Jazmines No. 18, Cancún, Quintana Roo, es responsable de atender las consultas que nos compartas al solicitar información sobre nuestros cursos. Para cualquier duda sobre este aviso, puedes escribir al <a href="https://wa.me/529983904706">+52 998 390 4706</a>.</p>
+      <h2>Información que nos compartes</h2>
+      <p>El formulario de esta página no almacena ni transmite tus respuestas a nuestros servidores. Al enviarlo, se abre WhatsApp con el nivel de experiencia, disponibilidad de motocicleta y programa que seleccionaste para que decidas si deseas enviar el mensaje. WhatsApp es un servicio de terceros sujeto a sus propios términos y aviso de privacidad.</p>
+      <h2>Finalidad y control de tus datos</h2>
+      <p>La información que decidas enviar por WhatsApp se utiliza para responder tu consulta, orientarte sobre nuestros programas y horarios y dar seguimiento a tu solicitud. Puedes pedir información, rectificación o eliminación de los datos compartidos contactándonos directamente. No vendemos tus datos personales.</p>
+      <h2>Cookies y terceros</h2>
+      <p>Este sitio no utiliza cookies de publicidad ni herramientas de analítica propias. Para mostrar la tipografía, tu navegador puede conectarse a Google Fonts; al abrir WhatsApp o Google Maps, aplican las políticas de esos servicios.</p>
+      <a class="button button-red" href="./index.html">Volver a MRT School <span aria-hidden="true">↗</span></a>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-bottom"><span>© <span id="current-year">2026</span> MRT School — Motor Racing Team</span><a href="./index.html">Inicio</a><span>Cancún, Quintana Roo</span></div>
+    </footer>
+    <script>document.querySelector("#current-year").textContent = String(new Date().getFullYear());</script>
+  </body>
+</html>
