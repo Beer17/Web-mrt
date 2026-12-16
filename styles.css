@@ -241,8 +241,8 @@ h1, h2, h3 { font-family: var(--font-display); }
 .whatsapp-float:hover { transform: translateY(-3px); background: #128d54; }
 .whatsapp-float .icon { width: 19px; height: 19px; }
 
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.reveal { opacity: 1; transform: none; transition: opacity .65s ease, transform .65s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 1000px) {
   .primary-nav { gap: 17px; }
