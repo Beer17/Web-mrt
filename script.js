@@ -121,29 +121,55 @@ captureUtm();
 
 // ==================== GESTIÓN DE COOKIES ====================
 const COOKIE_CONSENT_KEY = "mrt_cookie_consent";
-const cookieBanner = document.getElementById("cookie-banner");
-const cookieAccept = document.getElementById("cookie-accept");
-const cookieReject = document.getElementById("cookie-reject");
+
+function getCookieBanner() { return document.getElementById("cookie-banner"); }
+function getCookieAccept() { return document.getElementById("cookie-accept"); }
+function getCookieReject() { return document.getElementById("cookie-reject"); }
 
 function hasCookieConsent() {
-  return sessionStorage.getItem(COOKIE_CONSENT_KEY) === "accepted" || sessionStorage.getItem(COOKIE_CONSENT_KEY) === "rejected";
+  const val = sessionStorage.getItem(COOKIE_CONSENT_KEY);
+  return val === "accepted" || val === "rejected";
+}
+function hideCookieBanner() {
+  const banner = getCookieBanner();
+  if (banner) {
+    banner.hidden = true;
+    banner.style.display = "none";
+    banner.setAttribute("aria-hidden", "true");
+  }
 }
 function setCookieConsent(type) {
   sessionStorage.setItem(COOKIE_CONSENT_KEY, type);
-  if (cookieBanner) cookieBanner.hidden = true;
-  // Aquí puedes disparar píxeles si es "accepted"
+  hideCookieBanner();
   if (type === "accepted") {
     console.log("[MRT] Cookies aceptadas – píxeles activados");
   }
 }
-if (cookieBanner && cookieAccept && cookieReject) {
+
+function initCookieBanner() {
+  const banner = getCookieBanner();
+  const accept = getCookieAccept();
+  const reject = getCookieReject();
+
+  if (!banner || !accept || !reject) return;
+
   if (hasCookieConsent()) {
-    cookieBanner.hidden = true;
+    hideCookieBanner();
   } else {
-    cookieBanner.hidden = false;
+    banner.hidden = false;
+    banner.style.display = "block";
+    banner.setAttribute("aria-hidden", "false");
   }
-  cookieAccept.addEventListener("click", () => setCookieConsent("accepted"));
-  cookieReject.addEventListener("click", () => setCookieConsent("rejected"));
+
+  accept.addEventListener("click", () => setCookieConsent("accepted"));
+  reject.addEventListener("click", () => setCookieConsent("rejected"));
+}
+
+// Ejecutar cuando el DOM esté listo
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initCookieBanner);
+} else {
+  initCookieBanner();
 }
 
 // ==================== EVENTOS DE CTA (PÍXELES / ANALÍTICA) ====================
