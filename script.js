@@ -132,11 +132,14 @@ function hasCookieConsent() {
 }
 function hideCookieBanner() {
   const banner = getCookieBanner();
-  if (banner) {
+  if (!banner) return;
+  banner.classList.add("is-hiding");
+  setTimeout(() => {
     banner.hidden = true;
     banner.style.display = "none";
     banner.setAttribute("aria-hidden", "true");
-  }
+    banner.classList.remove("is-hiding");
+  }, 350);
 }
 function setCookieConsent(type) {
   sessionStorage.setItem(COOKIE_CONSENT_KEY, type);
