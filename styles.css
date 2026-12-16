@@ -528,7 +528,7 @@ h1, h2, h3 { font-family: var(--font-display); }
 .lightbox .caption { position: absolute; bottom: 30px; left: 0; right: 0; color: #c4cad2; font-size: 12px; text-align: center; }
 
 /* Contact */
-.contact-layout { display: grid; grid-template-columns: 1fr .85fr; gap: 50px; margin-top: 40px; }
+.contact-layout { display: grid; grid-template-columns: 1fr .85fr; gap: 30px; margin-top: 40px; align-items: start; }
 .contact-form { background: var(--paper); color: var(--ink); padding: 30px; border-radius: 2px; }
 .contact-form label { display: block; margin-bottom: 8px; font-size: 10px; font-weight: 700; color: #252a31; }
 .contact-form input, .contact-form select, .contact-form textarea {
@@ -536,7 +536,7 @@ h1, h2, h3 { font-family: var(--font-display); }
 }
 .contact-form textarea { height: 120px; padding-top: 10px; resize: vertical; }
 .contact-form .button { width: 100%; min-height: 52px; font-size: 12px; }
-.contact-card { background: var(--slate); padding: 24px 20px; border-radius: 2px; height: fit-content; }
+.contact-card { background: var(--slate); padding: 24px 20px; border-radius: 2px; }
 .contact-card h3 { margin: 0 0 18px; font-size: 17px; color: white; }
 .contact-item { display: flex; gap: 14px; margin-bottom: 18px; align-items: flex-start; }
 .contact-item .icon { flex: 0 0 auto; width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid rgba(230,57,70,.45); color: var(--red); border-radius: 2px; }
