@@ -34,7 +34,29 @@ bookingForm?.addEventListener("submit", (event) => {
     "",
     "¿Me pueden compartir información y disponibilidad?",
   ].join("\n");
-  const whatsappUrl = `https://wa.me/529983904706?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = `https://wa.me/529213114056?text=${encodeURIComponent(message)}`;
+  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+});
+
+const contactForm = document.querySelector("#contact-form");
+
+contactForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (!contactForm.reportValidity()) return;
+
+  const formData = new FormData(contactForm);
+  const message = [
+    "Hola, quiero información de MRT School (desde formulario de contacto).",
+    "",
+    `Nombre: ${formData.get("nombre")}`,
+    `Teléfono: ${formData.get("telefono")}`,
+    `Correo: ${formData.get("correo") || "No proporcionado"}`,
+    `Programa: ${formData.get("programa") || "No seleccionado"}`,
+    `Mensaje: ${formData.get("mensaje")}`,
+    "",
+    "¿Me pueden responder por WhatsApp o teléfono?",
+  ].join("\n");
+  const whatsappUrl = `https://wa.me/529213114056?text=${encodeURIComponent(message)}`;
   window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 });
 

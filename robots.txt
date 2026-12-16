@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /alumno/
+
+Sitemap: https://mrtschool.mx/sitemap.xml
