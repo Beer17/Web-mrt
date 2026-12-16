@@ -4,13 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b0d10" />
-    <meta name="description" content="MRT School — Escuela de manejo de motocicletas en Cancún, Quintana Roo. Cursos desde cero, manejo defensivo, clínicas técnicas y capacitación vial. Agenda tu clase por WhatsApp." />
+    <meta name="description" content="MRT School — Escuela de manejo de motocicletas en Cancún, Quintana Roo. Cursos desde cero, manejo defensivo, clínicas técnicas y capacitación vial. Agenda tu clase por WhatsApp +529213114056." />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_MX" />
     <meta property="og:title" content="MRT School | Escuela de manejo de motos en Cancún" />
     <meta property="og:description" content="Técnica, control y seguridad sobre dos ruedas. Conoce todos nuestros programas y agenda tu clase en Cancún, Q. Roo." />
     <meta property="og:image" content="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=85" />
     <meta property="og:site_name" content="MRT School" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@MRTSchool" />
+    <meta name="twitter:creator" content="@MRTSchool" />
+    <meta name="twitter:title" content="MRT School | Escuela de manejo de motos en Cancún" />
+    <meta name="twitter:description" content="Técnica, control y seguridad sobre dos ruedas. Agenda tu clase en Cancún, Q. Roo." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=85" />
     <title>MRT School | Escuela de manejo de motos en Cancún</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,13 +27,41 @@
     <link rel="stylesheet" href="./styles.css" />
     <link rel="canonical" href="https://mrtschool.mx/" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+
+    <!-- ==================== ANALÍTICA / PÍXELES (CAMPAÑAS) ==================== -->
+    <!-- Reemplaza los ID placeholder por los tuyos reales cuando actives campañas -->
+    <!-- Google Analytics 4 -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+    <!-- Meta Pixel (Facebook / Instagram) -->
+    <!--
+    <script>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', 'XXXXXXXXXXXXXXX');
+      fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXXX&ev=PageView&noscript=1" /></noscript>
+    -->
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": ["DrivingSchool", "LocalBusiness"],
+        "@type": ["DrivingSchool", "LocalBusiness", "EducationalOrganization"],
         "name": "MRT School — Motor Racing Team",
         "description": "Escuela especializada en manejo seguro de motocicletas, clínicas técnicas y capacitación vial en Cancún.",
         "telephone": "+529213114056",
+        "url": "https://mrtschool.mx/",
         "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=85",
         "address": {
           "@type": "PostalAddress",
@@ -40,11 +74,135 @@
           "@type": "City",
           "name": "Cancún"
         },
-        "sameAs": ["https://wa.me/529213114056"]
+        "sameAs": ["https://wa.me/529213114056"],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "14:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "00:00",
+            "closes": "00:00"
+          }
+        ]
       }
+    </script>
+
+    <!-- Esquema Course para cada programa (mejora SEO de campañas) -->
+    <script type="application/ld+json">
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Course",
+          "name": "Curso Básico de Manejo de Moto — Desde Cero",
+          "provider": {
+            "@type": "Organization",
+            "name": "MRT School — Motor Racing Team"
+          },
+          "description": "Construye confianza con los fundamentos y aprende a controlar tu moto desde el primer día. Equilibrio, postura, clutch, cambios y frenado.",
+          "educationalLevel": "Principiante",
+          "coursePrerequisites": "No se requiere experiencia previa",
+          "location": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Cancún",
+              "addressRegion": "Quintana Roo",
+              "addressCountry": "MX"
+            }
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Course",
+          "name": "Manejo Defensivo e Inteligente",
+          "provider": {
+            "@type": "Organization",
+            "name": "MRT School — Motor Racing Team"
+          },
+          "description": "Lee el entorno, anticípate a los riesgos y toma mejores decisiones en el camino. Puntos ciegos, distancia segura, lluvia y tráfico de Cancún.",
+          "educationalLevel": "Intermedio",
+          "coursePrerequisites": "Experiencia básica de manejo",
+          "location": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Cancún",
+              "addressRegion": "Quintana Roo",
+              "addressCountry": "MX"
+            }
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Course",
+          "name": "Clínicas Técnicas y Eventos de Perfeccionamiento",
+          "provider": {
+            "@type": "Organization",
+            "name": "MRT School — Motor Racing Team"
+          },
+          "description": "Perfecciona tus habilidades con entrenamiento técnico y ejercicios especializados. Control y técnica en curvas, habilidades avanzadas.",
+          "educationalLevel": "Avanzado",
+          "coursePrerequisites": "Manejo defensivo completado o equivalente",
+          "location": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Cancún",
+              "addressRegion": "Quintana Roo",
+              "addressCountry": "MX"
+            }
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Course",
+          "name": "Capacitación Vial B2B para Empresas y Escuelas",
+          "provider": {
+            "@type": "Organization",
+            "name": "MRT School — Motor Racing Team"
+          },
+          "description": "Programas de prevención vial para planteles educativos y equipos que trabajan sobre dos ruedas. Pláticas, capacitación para flotillas y programas para escuelas.",
+          "educationalLevel": "Profesional",
+          "coursePrerequisites": "Consultar disponibilidad para grupos",
+          "location": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Cancún",
+              "addressRegion": "Quintana Roo",
+              "addressCountry": "MX"
+            }
+          }
+        }
+      ]
     </script>
   </head>
   <body>
+    <!-- ==================== BANNER DE COOKIES ==================== -->
+    <div class="cookie-banner" id="cookie-banner" role="dialog" aria-modal="true" aria-label="Cookies y privacidad">
+      <div class="cookie-banner-inner container">
+        <div class="cookie-copy">
+          <strong>Usamos cookies y tecnologías similares.</strong>
+          <p>Para analizar el tráfico, medir el rendimiento de nuestras campañas y mostrarte contenido relevante. Al continuar aceptas nuestro <a href="./privacidad.html" target="_blank" rel="noopener noreferrer">Aviso de privacidad</a> y <a href="./terminos.html" target="_blank" rel="noopener noreferrer">Términos y condiciones</a>.</p>
+        </div>
+        <div class="cookie-actions">
+          <button class="button button-small button-outline cookie-reject" type="button" id="cookie-reject">Solo necesarias</button>
+          <button class="button button-small button-red cookie-accept" type="button" id="cookie-accept">Aceptar todo</button>
+        </div>
+      </div>
+    </div>
+
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="site-header">
       <div class="topline">
@@ -76,16 +234,20 @@
     </header>
 
     <main id="contenido">
+      <!-- ==================== HERO (ENFOQUE CAMPAÑA / CONVERSIÓN) ==================== -->
       <section class="hero" id="inicio">
         <div class="hero-photo" role="img" aria-label="Motocicleta lista para salir a rodar"></div>
         <div class="hero-shade"></div>
         <div class="container hero-content">
           <div class="hero-copy reveal">
-            <div class="eyebrow"><span class="eyebrow-line"></span> Escuela especializada en motociclismo <span class="eyebrow-sep">•</span> Cancún, Q. Roo</div>
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              Escuela especializada en motociclismo <span class="eyebrow-sep">•</span> Cancún, Q. Roo
+            </div>
             <h1>Aprende a rodar con <span>control, técnica</span> y seguridad.</h1>
             <p class="hero-lead">En MRT School (Motor Racing Team) formamos motociclistas responsables con cursos prácticos desde cero, manejo defensivo y clínicas especializadas.</p>
             <div class="hero-actions">
-              <a class="button button-red" href="https://wa.me/529213114056?text=Hola%2C%20quiero%20cotizar%20un%20curso%20en%20MRT%20School." target="_blank" rel="noopener noreferrer">
+              <a class="button button-red" href="https://wa.me/529213114056?text=Hola%2C%20quiero%20cotizar%20un%20curso%20en%20MRT%20School." target="_blank" rel="noopener noreferrer" data-event="cta_whatsapp_hero">
                 Cotizar mi curso por WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
               </a>
               <a class="button button-outline" href="#cursos">Explorar programas <span aria-hidden="true">↓</span></a>
@@ -104,6 +266,21 @@
         <div class="hero-bottom-line"><span>01 — APRENDE</span><span class="line"></span><span>RODA CON CONFIANZA</span></div>
       </section>
 
+      <!-- ==================== PROMOCIÓN / URGENCIA (CAMPAÑA) ==================== -->
+      <section class="promo-section reveal" aria-label="Promoción vigente">
+        <div class="container promo-inner">
+          <div class="promo-badge"><span class="dot"></span> ¡VIGENTE ESTE MES!</div>
+          <div class="promo-copy">
+            <h2>Descuento de lanzamiento en tu primer curso <span>en Cancún.</span></h2>
+            <p>Agenda antes de que termine el mes y obtén un beneficio exclusivo en tu matrícula. Cupos limitados por instructor.</p>
+          </div>
+          <a class="button button-red promo-cta" href="https://wa.me/529213114056?text=Hola%2C%20quiero%20aprovechar%20la%20promoci%C3%B3n%20de%20lanzamiento%20de%20MRT%20School%20en%20Canc%C3%BAn." target="_blank" rel="noopener noreferrer" data-event="cta_promo_whatsapp">
+            Quiero mi descuento <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================== TRUST STRIP ==================== -->
       <section class="trust-strip" aria-label="Formación MRT School">
         <div class="container trust-inner">
           <span class="trust-lead">Formación que va más allá de aprender a manejar</span>
@@ -114,6 +291,7 @@
         </div>
       </section>
 
+      <!-- ==================== METODOLOGÍA ==================== -->
       <section class="section section-light" id="metodologia">
         <div class="container">
           <div class="section-heading reveal">
@@ -156,6 +334,7 @@
         </div>
       </section>
 
+      <!-- ==================== CURSOS / PROGRAMAS ==================== -->
       <section class="section section-dark programs-section" id="cursos">
         <div class="container">
           <div class="section-heading section-heading-light reveal">
@@ -199,49 +378,42 @@
         </div>
       </section>
 
-      <section class="section booking-section" id="agenda">
-        <div class="booking-deco" aria-hidden="true">MRT</div>
-        <div class="container booking-layout">
-          <div class="booking-copy reveal">
-            <div class="eyebrow"><span class="eyebrow-line"></span> Tu siguiente paso empieza aquí</div>
-            <h2>Cuéntanos qué<br />necesitas. <span>Rodamos.</span></h2>
-            <p>Responde tres preguntas rápidas y te contactamos por WhatsApp para recomendarte un curso y consultar horarios.</p>
-            <div class="booking-benefits">
-              <div><span class="benefit-check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><strong>Sin compromiso</strong><small>Resuelve tus dudas antes de decidir.</small></span></div>
-              <div><span class="benefit-check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><strong>Orientación personal</strong><small>Recomendación según tu experiencia.</small></span></div>
+      <!-- ==================== TESTIMONIOS (CONVERSIÓN) ==================== -->
+      <section class="section section-light testimonials-section" id="testimonios">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <div class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Voces de la comunidad</div>
+              <h2>Lo que dicen<br /><span>nuestros alumnos.</span></h2>
             </div>
+            <p class="heading-aside">Historias reales de personas que aprendieron a rodar con MRT School en Cancún.</p>
           </div>
-          <form class="booking-form reveal" id="booking-form">
-            <div class="form-header"><span>AGENDA TU CLASE</span><span class="form-step">01 <i></i> 03</span></div>
-            <label for="experience">¿Cuál es tu nivel actual?</label>
-            <div class="select-wrap"><select id="experience" name="experience" required>
-              <option value="" selected disabled>Selecciona tu experiencia</option>
-              <option>Nunca he subido a una moto</option>
-              <option>Sé andar en bici, pero no en moto</option>
-              <option>Ya manejo, pero quiero perfeccionar</option>
-            </select><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></div>
-            <fieldset>
-              <legend>¿Cuentas con moto propia?</legend>
-              <div class="radio-options">
-                <label class="radio-card"><input type="radio" name="motorcycle" value="Sí, tengo moto" required /><span class="radio-dot"></span><span>Sí, tengo moto</span></label>
-                <label class="radio-card"><input type="radio" name="motorcycle" value="Necesito moto escuela" /><span class="radio-dot"></span><span>Necesito moto escuela</span></label>
-              </div>
-            </fieldset>
-            <label for="course">¿Qué programa te interesa?</label>
-            <div class="select-wrap"><select id="course" name="course" required>
-              <option value="" selected disabled>Elige un programa</option>
-              <option>Curso Básico</option>
-              <option>Manejo Defensivo</option>
-              <option>Curso para Mujeres</option>
-              <option>Clínica</option>
-              <option>Capacitación Empresa</option>
-            </select><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></div>
-            <button class="button button-red form-submit" type="submit">Enviar y consultar horarios <svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg></button>
-            <p class="form-privacy">Al continuar, WhatsApp se abrirá con tu consulta. <a href="./privacidad.html">Aviso de privacidad</a> · <a href="./terminos.html">Términos y condiciones</a>.</p>
-          </form>
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p>"Nunca había manejado una moto y en MRT School me enseñaron todo desde cero. Ahora voy al trabajo en mi propia moto."</p>
+              <span class="author">Daniela M.</span>
+              <span class="role">Cancún · Curso básico</span>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>"Excelente metodología y paciencia. Los grupos para mujeres son un gran apoyo para empezar sin miedo."</p>
+              <span class="author">Lucía P.</span>
+              <span class="role">Cancún · Grupo mujeres</span>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>"La clínica de curvas me dio mucha más confianza y control en la carretera. Recomendadísimo."</p>
+              <span class="author">Carlos R.</span>
+              <span class="role">Cancún · Clínica avanzada</span>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>"Capacitaron a nuestro equipo de reparto en manejo defensivo. Notamos la diferencia en la seguridad de nuestros mensajeros."</p>
+              <span class="author">Andrea G.</span>
+              <span class="role">Cancún · Empresa B2B</span>
+            </article>
+          </div>
         </div>
       </section>
 
+      <!-- ==================== RESPALDO ==================== -->
       <section class="recognition-section" id="respaldo">
         <div class="container recognition-layout">
           <div class="recognition-intro reveal">
@@ -271,6 +443,67 @@
         </div>
       </section>
 
+      <!-- ==================== AGENDA / FORMULARIO DE CONVERSIÓN ==================== -->
+      <section class="booking-section" id="agenda">
+        <div class="booking-deco" aria-hidden="true">MRT</div>
+        <div class="container booking-layout">
+          <div class="booking-copy reveal">
+            <div class="eyebrow"><span class="eyebrow-line"></span> Tu siguiente paso empieza aquí</div>
+            <h2>Cuéntanos qué<br />necesitas. <span>Rodamos.</span></h2>
+            <p>Responde tres preguntas rápidas y te contactamos por WhatsApp para recomendarte un curso y consultar horarios.</p>
+            <div class="booking-benefits">
+              <div><span class="benefit-check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><strong>Sin compromiso</strong><small>Resuelve tus dudas antes de decidir.</small></span></div>
+              <div><span class="benefit-check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><span><strong>Orientación personal</strong><small>Recomendación según tu experiencia.</small></span></div>
+            </div>
+          </div>
+          <form class="booking-form reveal" id="booking-form" novalidate>
+            <div class="form-header"><span>AGENDA TU CLASE</span><span class="form-step">01 <i></i> 03</span></div>
+            <!-- Campos ocultos para captura de UTM / campaña -->
+            <input type="hidden" name="utm_source" id="utm_source" value="" />
+            <input type="hidden" name="utm_medium" id="utm_medium" value="" />
+            <input type="hidden" name="utm_campaign" id="utm_campaign" value="" />
+            <input type="hidden" name="utm_content" id="utm_content" value="" />
+            <input type="hidden" name="utm_term" id="utm_term" value="" />
+            <input type="hidden" name="gclid" id="gclid" value="" />
+            <input type="hidden" name="fbclid" id="fbclid" value="" />
+            <input type="hidden" name="page_url" id="page_url" value="" />
+
+            <label for="experience">¿Cuál es tu nivel actual?</label>
+            <div class="select-wrap"><select id="experience" name="experience" required>
+              <option value="" selected disabled>Selecciona tu experiencia</option>
+              <option>Nunca he subido a una moto</option>
+              <option>Sé andar en bici, pero no en moto</option>
+              <option>Ya manejo, pero quiero perfeccionar</option>
+            </select><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></div>
+            <p class="field-error" id="error-experience" role="alert"></p>
+
+            <fieldset>
+              <legend>¿Cuentas con moto propia?</legend>
+              <div class="radio-options">
+                <label class="radio-card"><input type="radio" name="motorcycle" value="Sí, tengo moto" required /><span class="radio-dot"></span><span>Sí, tengo moto</span></label>
+                <label class="radio-card"><input type="radio" name="motorcycle" value="Necesito moto escuela" /><span class="radio-dot"></span><span>Necesito moto escuela</span></label>
+              </div>
+            </fieldset>
+            <p class="field-error" id="error-motorcycle" role="alert"></p>
+
+            <label for="course">¿Qué programa te interesa?</label>
+            <div class="select-wrap"><select id="course" name="course" required>
+              <option value="" selected disabled>Elige un programa</option>
+              <option>Curso Básico</option>
+              <option>Manejo Defensivo</option>
+              <option>Curso para Mujeres</option>
+              <option>Clínica</option>
+              <option>Capacitación Empresa</option>
+            </select><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></div>
+            <p class="field-error" id="error-course" role="alert"></p>
+
+            <button class="button button-red form-submit" type="submit">Enviar y consultar horarios <svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg></button>
+            <p class="form-privacy">Al continuar, WhatsApp se abrirá con tu consulta. <a href="./privacidad.html">Aviso de privacidad</a> · <a href="./terminos.html">Términos y condiciones</a>.</p>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== PREGUNTAS FRECUENTES ==================== -->
       <section class="section faq-section" id="preguntas">
         <div class="container faq-layout">
           <div class="faq-intro reveal">
@@ -300,6 +533,7 @@
         </div>
       </section>
 
+      <!-- ==================== UBICACIÓN ==================== -->
       <section class="location-section" id="ubicacion">
         <div class="location-image" role="img" aria-label="Motocicleta en un camino abierto"></div>
         <div class="location-overlay"></div>
@@ -337,6 +571,19 @@
       <svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg><span>Hablemos</span>
     </a>
 
+    <!-- ==================== MODAL DE ÉXITO ==================== -->
+    <div class="modal-overlay" id="success-modal" role="dialog" aria-modal="true" aria-label="Mensaje enviado">
+      <div class="modal" aria-labelledby="success-title">
+        <div class="modal-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></div>
+        <h2 id="success-title">¡Mensaje enviado!</h2>
+        <p>Tu consulta se ha abierto en WhatsApp. Un asesor de MRT School se pondrá en contacto contigo cuanto antes para confirmar tu curso y horarios.</p>
+        <div class="modal-actions">
+          <button class="button button-outline modal-close" type="button">Cerrar</button>
+          <a class="button button-red" href="https://wa.me/529213114056" target="_blank" rel="noopener noreferrer">Seguir en WhatsApp <span>↗</span></a>
+        </div>
+      </div>
+    </div>
+
     <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
       <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
@@ -345,7 +592,7 @@
       <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></symbol>
       <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3 3.7-3.7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></symbol>
       <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></symbol>
-      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7" /></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10 7-10-7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7" /></symbol>
       <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.7" /><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="1.7" /><circle cx="12" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.7" /></symbol>
       <symbol id="i-people" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.9m-3-11.9a4 4 0 0 1 0 7.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></symbol>
       <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.7" /><path d="M12 16v-4m0-4h.01" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></symbol>

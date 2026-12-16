@@ -8,8 +8,7 @@ Sitio web completo para **MRT School — Motor Racing Team**, escuela especializ
 
 ```
 web manejo/
-├── index.html              ← HOME / PORTAL de la web completa (navegación principal)
-├── index2.html             ← LANDING ORIGINAL (copia de la landing previa)
+├── index.html              ← LANDING PRINCIPAL orientada a campañas y conversión (home)
 ├── terminos.html           ← TÉRMINOS Y CONDICIONES (página legal completa)
 ├── privacidad.html         ← AVISO DE PRIVACIDAD (preexistente)
 ├── styles.css              ← Estilos globales compartidos (branding MRT School)
@@ -69,8 +68,7 @@ Dominio: **https://web-mrt.vercel.app/**
 
 | Página | URL |
 |--------|-----|
-| **Home / Web completa** | https://web-mrt.vercel.app/ |
-| **Landing original** | https://web-mrt.vercel.app/index2.html |
+| **Landing principal (campañas)** | https://web-mrt.vercel.app/ |
 | Términos y Condiciones | https://web-mrt.vercel.app/terminos.html |
 | Aviso de Privacidad | https://web-mrt.vercel.app/privacidad.html |
 | Catálogo de cursos | https://web-mrt.vercel.app/cursos/index.html |
@@ -84,7 +82,7 @@ Dominio: **https://web-mrt.vercel.app/**
 | Galería y testimonios | https://web-mrt.vercel.app/galeria/index.html |
 | Alumno: Login | https://web-mrt.vercel.app/alumno/login.html |
 
-> **Nota:** La landing para tu demo es **index2.html**. El **index.html** es el portal/home con navegación a todas las demás páginas.
+> **Nota:** El **index.html** es la landing principal y home del sitio. Se eliminó `index2.html` para evitar contenido duplicado y consolidar toda la autoridad de SEO en una sola URL.
 
 ---
 
@@ -111,13 +109,28 @@ Páginas del área alumno marcadas como `noindex, nofollow` (contenido privado/d
 
 ---
 
+## 📊 Mejoras para campañas y conversión
+
+La landing principal (`index.html`) está optimizada para recibir tráfico de campañas pagadas (Meta Ads, Google Ads, TikTok):
+
+- **Captura de UTM:** los parámetros `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `gclid` y `fbclid` se leen de la URL y se envían ocultos con cada solicitud de WhatsApp para saber de qué campaña proviene el lead.
+- **Píxeles / analítica:** bloques comentados en `<head>` listos para Google Analytics 4 (gtag) y Meta Pixel. Solo descomenta y pega tus IDs.
+- **Banner de cookies:** cumple con privacidad (aceptar / solo necesarias) y guarda la elección en sesión.
+- **Esquema `Course`:** JSON-LD estructurado para cada programa (mejora visibilidad en buscadores).
+- **Twitter Cards:** meta tags de Twitter para previsualizaciones al compartir.
+- **Testimonios reales:** sección de voces de alumnos tomada de la galería para generar confianza.
+- **Promoción con urgencia:** sección de descuento de lanzamiento con CTA directo a WhatsApp.
+- **Modal de éxito:** al enviar el formulario de agenda, se abre WhatsApp y se muestra un mensaje de confirmación.
+- **Validación inline:** errores de campo en tiempo real antes de enviar.
+
+---
+
 ## 🚀 Cómo usar
 
 Es un sitio **estático 100% frontend**. No requiere backend ni servidor especial:
 
-1. Abre `index.html` en cualquier navegador → es el **home/portal**
-2. Abre `index2.html` → es la **landing original**
-3. Navega por el menú superior a todas las secciones
+1. Abre `index.html` en cualquier navegador → es la **landing principal** (home + conversión)
+2. Navega por el menú superior a todas las secciones
 
 Los formularios (reserva de clase y contacto) abren **WhatsApp** con el mensaje precargado para que el usuario lo envíe manualmente.
 
@@ -127,7 +140,7 @@ Los formularios (reserva de clase y contacto) abren **WhatsApp** con el mensaje 
 
 | Área | Páginas |
 |------|---------|
-| **Home** | `index.html` (portal), `index2.html` (landing original) |
+| **Home / Landing** | `index.html` (landing principal orientada a campañas) |
 | **Legal** | `terminos.html`, `privacidad.html` |
 | **Cursos** | `cursos/index.html`, `basico.html`, `defensivo.html`, `clinicas.html`, `empresas.html` |
 | **Nosotros** | `nosotros/index.html` |

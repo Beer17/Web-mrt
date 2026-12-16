@@ -350,6 +350,59 @@ h1, h2, h3 { font-family: var(--font-display); }
   .location-content h2 { font-size: 39px; }
 }
 /* ============================================================
+   COMPONENTES CAMPAÑA / CONVERSIÓN (Landing index.html)
+   ============================================================ */
+
+/* Promo / urgencia */
+.promo-section {
+  background: var(--red);
+  color: white;
+  padding: 46px 0;
+  overflow: hidden;
+}
+.promo-inner { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; }
+.promo-badge { display: inline-flex; align-items: center; gap: 8px; font: 700 10px var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.75); margin-bottom: 14px; }
+.promo-badge .dot { width: 7px; height: 7px; border-radius: 100%; background: #fff; box-shadow: 0 0 14px rgba(255,255,255,.9); animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.55;transform:scale(1.25);} }
+.promo-copy h2 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 40px); font-weight: 800; letter-spacing: -.05em; line-height: 1.2; }
+.promo-copy h2 span { background: linear-gradient(100deg, var(--cyan) 0%, #2260f5 48%, var(--red) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.promo-copy p { margin: 0; color: rgba(255,255,255,.9); font-size: 12px; line-height: 1.7; max-width: 430px; }
+.promo-cta { min-height: 52px; padding: 0 26px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+
+/* Testimonios */
+.testimonials-section { padding: 104px 0; background: var(--paper); color: var(--ink); }
+.testimonial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 34px; }
+.testimonial-card { padding: 24px 20px; background: var(--white); border: 1px solid var(--line); border-radius: 2px; display: flex; flex-direction: column; gap: 14px; }
+.testimonial-card p { color: #66717c; font-size: 11px; line-height: 1.8; font-style: italic; margin: 0; flex: 1; }
+.testimonial-card .author { color: #252a31; font-weight: 800; font-size: 11px; }
+.testimonial-card .role { color: #8e98a4; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; margin-top: 2px; }
+
+/* Banner de cookies */
+.cookie-banner { position: fixed; inset: auto 0 0 0; z-index: 100; background: rgba(11,13,16,.92); backdrop-filter: blur(10px); border-top: 1px solid rgba(255,255,255,.12); color: #d0d5dc; }
+.cookie-banner[hidden] { display: none !important; }
+.cookie-banner-inner { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; padding: 22px 0; }
+.cookie-copy strong { display: block; color: white; font-size: 11px; font-weight: 800; margin-bottom: 6px; }
+.cookie-copy p { margin: 0; font-size: 10px; line-height: 1.7; color: #b6bec8; }
+.cookie-copy a { color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
+.cookie-actions { display: flex; gap: 10px; flex-shrink: 0; }
+.cookie-banner .button-small { min-height: 40px; font-size: 10px; }
+
+/* Errores de campo */
+.field-error { color: var(--red-dark); font-size: 9px; margin: 4px 0 10px; min-height: 13px; }
+
+/* Modal de éxito */
+.modal-overlay { position: fixed; inset: 0; z-index: 200; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.7); backdrop-filter: blur(6px); padding: 24px; }
+.modal-overlay[open] { display: flex; }
+.modal { width: min(460px, 92vw); background: var(--white); color: var(--ink); border-radius: 4px; padding: 32px 28px; text-align: center; position: relative; }
+.modal-icon { width: 48px; height: 48px; margin: 0 auto 18px; display: grid; place-items: center; background: #eef7ee; border-radius: 50%; color: #18a866; }
+.modal-icon .icon { width: 26px; height: 26px; }
+.modal h2 { margin: 0 0 12px; font-size: 24px; font-weight: 800; letter-spacing: -.04em; }
+.modal p { color: #66717c; font-size: 12px; line-height: 1.8; margin: 0 0 26px; }
+.modal-actions { display: flex; gap: 12px; justify-content: center; }
+.modal-actions .button { min-height: 48px; padding: 0 22px; font-size: 11px; }
+.modal-close { color: #252a31; }
+
+/* ============================================================
    COMPONENTES PÁGINAS INTERNAS (SEO Cancún / MRT School)
    ============================================================ */
 
@@ -584,4 +637,21 @@ h1, h2, h3 { font-family: var(--font-display); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
+  .promo-badge .dot { animation: none; }
+}
+
+/* Responsividad componentes campaña */
+@media (max-width: 760px) {
+  .promo-inner { grid-template-columns: 1fr; gap: 18px; }
+  .promo-copy { max-width: none; }
+  .promo-cta { white-space: normal; min-height: 48px; padding-inline: 18px; font-size: 11px; }
+  .testimonial-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .cookie-banner-inner { grid-template-columns: 1fr; gap: 16px; }
+  .cookie-actions { justify-content: stretch; }
+  .cookie-banner .button-small { flex: 1; text-align: center; }
+}
+@media (max-width: 470px) {
+  .testimonial-grid { grid-template-columns: 1fr; }
+  .modal-actions { flex-direction: column; }
+  .modal-actions .button { width: 100%; }
 }
