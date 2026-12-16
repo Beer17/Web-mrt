@@ -63,6 +63,31 @@ web manejo/
 
 ---
 
+## 🌐 URLs del sitio (Vercel)
+
+Dominio: **https://web-mrt.vercel.app/**
+
+| Página | URL |
+|--------|-----|
+| **Home / Web completa** | https://web-mrt.vercel.app/ |
+| **Landing original** | https://web-mrt.vercel.app/index2.html |
+| Términos y Condiciones | https://web-mrt.vercel.app/terminos.html |
+| Aviso de Privacidad | https://web-mrt.vercel.app/privacidad.html |
+| Catálogo de cursos | https://web-mrt.vercel.app/cursos/index.html |
+| Curso básico desde cero | https://web-mrt.vercel.app/cursos/basico.html |
+| Manejo defensivo | https://web-mrt.vercel.app/cursos/defensivo.html |
+| Clínicas y eventos | https://web-mrt.vercel.app/cursos/clinicas.html |
+| Capacitación empresas | https://web-mrt.vercel.app/cursos/empresas.html |
+| Sobre nosotros | https://web-mrt.vercel.app/nosotros/index.html |
+| Contacto extendido | https://web-mrt.vercel.app/contacto/index.html |
+| Blog principal | https://web-mrt.vercel.app/blog/index.html |
+| Galería y testimonios | https://web-mrt.vercel.app/galeria/index.html |
+| Alumno: Login | https://web-mrt.vercel.app/alumno/login.html |
+
+> **Nota:** La landing para tu demo es **index2.html**. El **index.html** es el portal/home con navegación a todas las demás páginas.
+
+---
+
 ## 🎨 Branding preservado
 
 - **Colores:** Rojo MRT (`#f21824`), azul (`#1938e8`), cyan (`#00a8f4`), fondo oscuro (`#0b0d10`)
